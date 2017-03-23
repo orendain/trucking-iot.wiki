@@ -1,4 +1,4 @@
-# Trucking Scripts
+# Scripts
 
 A collection of scripts to help automate the setup, deployment and project building process.
 

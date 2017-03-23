@@ -1,4 +1,4 @@
-# Trucking Schema Registrar
+# Schema Registrar
 
 This module is responsible for registering schema with the Schema Registry.
 

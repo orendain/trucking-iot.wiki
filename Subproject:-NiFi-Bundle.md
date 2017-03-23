@@ -1,4 +1,4 @@
-# Trucking NiFi Bundle
+# NiFi Bundle
 
 A NiFi bundle that includes relevant NiFi processors and controller services.
 

@@ -1,4 +1,4 @@
-# Trucking Commons
+# Commons
 
 This subproject houses the shared, common components for the Trucking IoT project.
 

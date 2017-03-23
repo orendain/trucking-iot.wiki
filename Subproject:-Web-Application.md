@@ -1,4 +1,4 @@
-# Trucking Web Application
+# Web Application
 
 Run `/scripts/builds/web-application.sh` on the cluster to build and run the application.
 

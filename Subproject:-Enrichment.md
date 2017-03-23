@@ -1,4 +1,4 @@
-# Trucking Enrichment
+# Enrichment
 
 A library with a set of APIs for enriching trucking data.  The different APIs that currently exist:
 

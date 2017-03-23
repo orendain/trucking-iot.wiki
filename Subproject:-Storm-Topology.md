@@ -1,4 +1,4 @@
-# Trucking Storm Topology
+# Storm Topology
 
 This module defines and builds Storm topologies that are deployed to Hadoop.
 

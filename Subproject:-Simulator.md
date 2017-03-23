@@ -1,4 +1,4 @@
-# Trucking Simulator
+# Simulator
 
 This is a robust, extensible simulator engine that generates trucking-related data for the larger Trucking IoT project.
 
